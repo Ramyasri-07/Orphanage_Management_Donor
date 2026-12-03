@@ -1,0 +1,23 @@
+.pending-status{
+
+    color:#d97706;
+
+    font-weight:bold;
+
+}
+
+.approved-status{
+
+    color:#16a34a;
+
+    font-weight:bold;
+
+}
+
+.rejected-status{
+
+    color:#dc2626;
+
+    font-weight:bold;
+
+}

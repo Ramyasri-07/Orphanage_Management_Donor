@@ -1,0 +1,610 @@
+/* ===========================
+   PAGE
+=========================== */
+
+.need-details-container{
+
+    width:90%;
+    max-width:1400px;
+    margin:30px auto;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.loading{
+
+    text-align:center;
+    margin-top:100px;
+    color:#444;
+
+}
+
+/* ===========================
+   BACK BUTTON
+=========================== */
+
+.back-row{
+
+    margin-bottom:25px;
+
+}
+
+.back-btn{
+
+    background:#2d7ef7;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    background:#1d5fc7;
+
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.details-grid{
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:35px;
+
+}
+
+/* ===========================
+   LEFT SECTION
+=========================== */
+
+.left-section{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.need-banner{
+
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.12);
+
+}
+
+.title-row{
+
+    margin-top:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.title-row h1{
+
+    margin:0;
+    color:#222;
+    font-size:34px;
+
+}
+
+.organization{
+
+    margin-top:8px;
+    color:#666;
+    font-size:16px;
+
+}
+
+/* ===========================
+   BADGES
+=========================== */
+
+.verified{
+
+    background:#28a745;
+    color:white;
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:bold;
+
+}
+
+.category-badge{
+
+    margin-top:18px;
+    display:inline-block;
+    background:#edf3ff;
+    color:#2d7ef7;
+    padding:10px 18px;
+    border-radius:30px;
+    font-weight:bold;
+    width:fit-content;
+
+}/* ===========================
+   PROGRESS CARD
+=========================== */
+
+.progress-card{
+
+    background:#ffffff;
+    margin-top:25px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.amount-row{
+
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+
+}
+
+.amount-row small{
+
+    color:#777;
+    display:block;
+    margin-bottom:6px;
+
+}
+
+.amount-row h2{
+
+    margin:0;
+    color:#222;
+    font-size:28px;
+
+}
+
+/* ===========================
+   PROGRESS BAR
+=========================== */
+
+.progress-bar{
+
+    width:100%;
+    height:14px;
+    background:#e8e8e8;
+    border-radius:20px;
+    overflow:hidden;
+    margin:20px 0;
+
+}
+
+.progress-fill{
+
+    height:100%;
+    background:linear-gradient(90deg,#1ecb72,#2d7ef7);
+    border-radius:20px;
+    transition:.5s;
+
+}
+
+.stats-row{
+
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+
+}
+
+.stats-row small{
+
+    color:#777;
+    display:block;
+    margin-bottom:5px;
+
+}
+
+.stats-row h3{
+
+    margin:0;
+    color:#111;
+
+}
+
+/* ===========================
+   ABOUT CARD
+=========================== */
+
+.about-card{
+
+    margin-top:30px;
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.about-card h2{
+
+    margin-bottom:15px;
+    color:#222;
+
+}
+
+.about-card p{
+
+    line-height:1.8;
+    color:#555;
+    text-align:justify;
+
+}
+
+/* ===========================
+   RIGHT SECTION
+=========================== */
+
+.right-section{
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+
+}
+
+/* ===========================
+   DONATION CARD
+=========================== */
+
+.donation-card{
+
+    background:#ffffff;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.donation-card h2{
+
+    margin-bottom:10px;
+    color:#222;
+
+}
+
+.donation-card p{
+
+    color:#666;
+    margin-bottom:15px;
+
+}
+
+.donate-button{
+
+    width:100%;
+    padding:14px;
+    background:#28a745;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    margin-bottom:20px;
+
+}
+
+.donate-button:hover{
+
+    background:#218838;
+
+}
+
+.donation-card hr{
+
+    border:none;
+    border-top:1px solid #ddd;
+    margin:20px 0;
+
+}
+
+.donation-card strong{
+
+    color:#111;
+
+}
+
+/* ===========================
+   VERIFICATION CARD
+=========================== */
+
+.verify-card{
+
+    background:#ffffff;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.verify-card h3{
+
+    margin-bottom:18px;
+    color:#222;
+
+}
+
+.verify-item{
+
+    padding:12px 0;
+    border-bottom:1px solid #eee;
+    color:#28a745;
+    font-weight:600;
+
+}
+
+.verify-item:last-child{
+
+    border-bottom:none;
+
+}
+/* ===========================
+   DONATION MODAL
+=========================== */
+
+.modal-overlay{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.55);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+
+}
+
+.donation-modal{
+
+    width:430px;
+    background:#fff;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 12px 35px rgba(0,0,0,.25);
+    animation:popup .3s ease;
+
+}
+
+@keyframes popup{
+
+    from{
+
+        transform:scale(.8);
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+        opacity:1;
+
+    }
+
+}
+
+.donation-modal h2{
+
+    margin:0;
+    color:#222;
+    text-align:center;
+
+}
+
+.modal-subtitle{
+
+    text-align:center;
+    color:#777;
+    margin:12px 0 25px;
+
+}
+
+.donation-modal input,
+.donation-modal select{
+
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    margin-bottom:18px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+
+}
+
+.donation-modal input:focus,
+.donation-modal select:focus{
+
+    border-color:#2d7ef7;
+
+}
+
+.modal-buttons{
+
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+
+}
+
+.confirm-btn{
+
+    flex:1;
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:13px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+.confirm-btn:hover{
+
+    background:#218838;
+
+}
+
+.cancel-btn{
+
+    flex:1;
+    background:#dc3545;
+    color:white;
+    border:none;
+    padding:13px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+.cancel-btn:hover{
+
+    background:#c82333;
+
+}
+
+/* ===========================
+   DONATION INFO CARD
+=========================== */
+
+.recent-card{
+
+    margin-top:35px;
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+.recent-card h2{
+
+    margin-bottom:20px;
+    color:#222;
+
+}
+
+.recent-row{
+
+    display:flex;
+    justify-content:space-between;
+    padding:14px 0;
+    border-bottom:1px solid #eee;
+
+}
+
+.recent-row:last-child{
+
+    border-bottom:none;
+
+}
+
+.recent-row span{
+
+    color:#666;
+
+}
+
+.recent-row strong{
+
+    color:#111;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .details-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .need-banner{
+
+        height:300px;
+
+    }
+
+    .title-row{
+
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+
+    }
+
+    .amount-row,
+    .stats-row{
+
+        flex-direction:column;
+        gap:15px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .need-details-container{
+
+        width:95%;
+
+    }
+
+    .donation-modal{
+
+        width:92%;
+
+    }
+
+    .modal-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .confirm-btn,
+    .cancel-btn{
+
+        width:100%;
+
+    }
+
+    .back-btn{
+
+        width:100%;
+
+    }
+
+}
